@@ -1,0 +1,20 @@
+# Python
+pycache/
+*.pyc
+.vscode/
+.ai-env/
+ai-env/
+venv/
+.env
+
+# Data & artifacts
+*.csv
+*.npz
+*.pkl
+*.h5
+*.keras
+*.png
+*.jpg
+
+# Logs
+*.log
